@@ -4,4 +4,4 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 Currently, two official plugins are available:
 
-- (https://mukesh7590.github.io/zomato-clone/)) uses [SWC](https://swc.rs/) for Fast Refresh
+- vistWebPage [SWC](https://mukesh7590.github.io/zomato-clone/) for Fast Refresh
